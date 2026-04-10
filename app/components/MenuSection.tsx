@@ -21,7 +21,7 @@ const menuData = {
       name: "Cortado",
       desc: "Equal parts espresso and warm milk. The perfect balance.",
       price: "₹220",
-      img: "https://images.unsplash.com/photo-1485808191679-5f86510bd9d4?w=600&q=80",
+      img: "/image.jfif",
     },
     {
       name: "Cappuccino",
@@ -112,7 +112,13 @@ const menuData = {
 
 type Category = keyof typeof menuData;
 
-function MenuCard({ item, i }: { item: (typeof menuData.Espresso)[0]; i: number }) {
+function MenuCard({
+  item,
+  i,
+}: {
+  item: (typeof menuData.Espresso)[0];
+  i: number;
+}) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 30 }}
@@ -140,7 +146,10 @@ function MenuCard({ item, i }: { item: (typeof menuData.Espresso)[0]; i: number 
         />
         <div
           className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-          style={{ background: "linear-gradient(to top, rgba(44,26,14,0.4) 0%, transparent 60%)" }}
+          style={{
+            background:
+              "linear-gradient(to top, rgba(44,26,14,0.4) 0%, transparent 60%)",
+          }}
         />
       </div>
       <div className="p-5">
@@ -195,14 +204,18 @@ export default function MenuSection() {
           className="flex flex-col items-center text-center mb-14"
         >
           <span className="section-label mb-4">What We Serve</span>
-          <h2 className="display-serif text-5xl lg:text-6xl" style={{ color: "var(--espresso)" }}>
+          <h2
+            className="display-serif text-5xl lg:text-6xl"
+            style={{ color: "var(--espresso)" }}
+          >
             The Menu
           </h2>
           <p
             className="font-sans text-sm leading-relaxed mt-4 max-w-md"
             style={{ color: "var(--espresso)", opacity: 0.6 }}
           >
-            Every item is prepared fresh daily using seasonal, locally sourced ingredients.
+            Every item is prepared fresh daily using seasonal, locally sourced
+            ingredients.
           </p>
         </motion.div>
 
@@ -226,7 +239,8 @@ export default function MenuSection() {
                 color: active === cat ? "var(--cream)" : "var(--espresso)",
                 background: active === cat ? "var(--espresso)" : "transparent",
                 border: "1px solid",
-                borderColor: active === cat ? "var(--espresso)" : "var(--latte)",
+                borderColor:
+                  active === cat ? "var(--espresso)" : "var(--latte)",
                 cursor: "none",
               }}
             >

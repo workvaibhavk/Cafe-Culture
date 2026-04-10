@@ -21,7 +21,7 @@ export default function AboutSection() {
       id="about"
       ref={ref}
       className="py-24 lg:py-36 px-6 md:px-12 lg:px-24 max-w-7xl mx-auto"
-      aria-label="About Lumière Café"
+      aria-label="About Café Culture"
     >
       <div className="grid md:grid-cols-2 gap-12 lg:gap-24 items-center">
         {/* Image side */}
@@ -35,14 +35,17 @@ export default function AboutSection() {
           <div className="relative aspect-[3/4] overflow-hidden">
             <Image
               src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80"
-              alt="Warm interior of Lumière Café"
+              alt="Warm interior of Café Culture"
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 45vw"
             />
             <div
               className="absolute inset-0"
-              style={{ background: "linear-gradient(to top, rgba(44,26,14,0.3) 0%, transparent 50%)" }}
+              style={{
+                background:
+                  "linear-gradient(to top, rgba(44,26,14,0.3) 0%, transparent 50%)",
+              }}
             />
           </div>
 
@@ -55,10 +58,16 @@ export default function AboutSection() {
             className="absolute -bottom-6 -right-6 paper-card p-5 shadow-xl"
             style={{ border: "1px solid var(--latte)" }}
           >
-            <p className="italic-serif text-2xl" style={{ color: "var(--espresso)" }}>
+            <p
+              className="italic-serif text-2xl"
+              style={{ color: "var(--espresso)" }}
+            >
               Est. 2012
             </p>
-            <p className="font-sans text-xs mt-1" style={{ color: "var(--sage)" }}>
+            <p
+              className="font-sans text-xs mt-1"
+              style={{ color: "var(--sage)" }}
+            >
               Single Origin Coffee
             </p>
           </motion.div>
@@ -108,8 +117,21 @@ export default function AboutSection() {
             <span className="deco-line" />
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
               <circle cx="12" cy="12" r="3" fill="var(--latte)" />
-              <circle cx="12" cy="12" r="6" stroke="var(--latte)" strokeWidth="0.5" />
-              <circle cx="12" cy="12" r="9" stroke="var(--latte)" strokeWidth="0.5" opacity="0.4" />
+              <circle
+                cx="12"
+                cy="12"
+                r="6"
+                stroke="var(--latte)"
+                strokeWidth="0.5"
+              />
+              <circle
+                cx="12"
+                cy="12"
+                r="9"
+                stroke="var(--latte)"
+                strokeWidth="0.5"
+                opacity="0.4"
+              />
             </svg>
             <span className="deco-line" />
           </motion.div>
@@ -122,9 +144,9 @@ export default function AboutSection() {
             className="font-sans text-base leading-[1.8] font-300"
             style={{ color: "var(--espresso)", opacity: 0.75 }}
           >
-            Lumière began in a small corner of the city with one roaster,
-            two pour-overs, and an unwavering belief that a great cup of
-            coffee could change your entire day.
+            Lumière began in a small corner of the city with one roaster, two
+            pour-overs, and an unwavering belief that a great cup of coffee
+            could change your entire day.
           </motion.p>
 
           <motion.p
@@ -137,8 +159,8 @@ export default function AboutSection() {
           >
             Over a decade later, we still work directly with farmers across
             Ethiopia, Colombia, and Guatemala — visiting every farm, tasting
-            every harvest. Our roast profiles are designed to honour the
-            land, not mask it.
+            every harvest. Our roast profiles are designed to honour the land,
+            not mask it.
           </motion.p>
 
           <motion.div
@@ -155,8 +177,18 @@ export default function AboutSection() {
               { num: "4.9★", label: "Avg. rating" },
             ].map((stat) => (
               <div key={stat.label}>
-                <p className="display-serif text-3xl" style={{ color: "var(--espresso)" }}>{stat.num}</p>
-                <p className="font-sans text-xs mt-1" style={{ color: "var(--sage)" }}>{stat.label}</p>
+                <p
+                  className="display-serif text-3xl"
+                  style={{ color: "var(--espresso)" }}
+                >
+                  {stat.num}
+                </p>
+                <p
+                  className="font-sans text-xs mt-1"
+                  style={{ color: "var(--sage)" }}
+                >
+                  {stat.label}
+                </p>
               </div>
             ))}
           </motion.div>

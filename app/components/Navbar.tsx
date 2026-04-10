@@ -37,12 +37,16 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
           {/* Logo */}
-          <a href="#" className="flex flex-col leading-none group" aria-label="Lumière Café home">
+          <a
+            href="#"
+            className="flex flex-col leading-none group"
+            aria-label="Café Culture home"
+          >
             <span
               className="display-serif text-2xl tracking-tight"
               style={{ color: "var(--espresso)" }}
             >
-              Lumière
+              Cafe Culture
             </span>
             <span
               className="section-label text-[9px] tracking-[0.3em]"
@@ -72,7 +76,10 @@ export default function Navbar() {
 
           {/* Reserve CTA */}
           <div className="hidden md:flex items-center gap-4">
-            <a href="#visit" className="btn-primary font-sans text-xs py-3 px-6">
+            <a
+              href="#visit"
+              className="btn-primary font-sans text-xs py-3 px-6"
+            >
               Reserve a Table
             </a>
           </div>

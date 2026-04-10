@@ -23,7 +23,10 @@ export default function VisitSection() {
           className="flex flex-col items-center text-center mb-14"
         >
           <span className="section-label mb-4">Find Us</span>
-          <h2 className="display-serif text-5xl lg:text-6xl" style={{ color: "var(--espresso)" }}>
+          <h2
+            className="display-serif text-5xl lg:text-6xl"
+            style={{ color: "var(--espresso)" }}
+          >
             Come{" "}
             <span className="italic-serif" style={{ color: "var(--latte)" }}>
               visit
@@ -44,11 +47,15 @@ export default function VisitSection() {
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.1!2d72.8777!3d19.0760!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDA0JzMzLjYiTiA3MsKwNTInMzkuNyJF!5e0!3m2!1sen!2sin!4v1234567890"
               width="100%"
               height="420"
-              style={{ border: 0, display: "block", filter: "sepia(0.3) saturate(0.8)" }}
+              style={{
+                border: 0,
+                display: "block",
+                filter: "sepia(0.3) saturate(0.8)",
+              }}
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Lumière Café location on Google Maps"
+              title="Café Culture location on Google Maps"
             />
           </motion.div>
 
@@ -60,51 +67,85 @@ export default function VisitSection() {
             className="paper-card p-8 lg:p-10"
             style={{ border: "1px solid rgba(200,168,130,0.2)" }}
           >
-            <h3 className="display-serif text-3xl mb-8" style={{ color: "var(--espresso)" }}>
-              Lumière Café & Roastery
+            <h3
+              className="display-serif text-3xl mb-8"
+              style={{ color: "var(--espresso)" }}
+            >
+              Café Culture & Roastery
             </h3>
 
             <div className="flex flex-col gap-6">
               <div className="flex gap-4">
-                <MapPin size={18} style={{ color: "var(--latte)", flexShrink: 0, marginTop: 2 }} />
+                <MapPin
+                  size={18}
+                  style={{ color: "var(--latte)", flexShrink: 0, marginTop: 2 }}
+                />
                 <div>
-                  <p className="font-sans text-xs font-600 tracking-widest uppercase mb-1" style={{ color: "var(--sage)" }}>
+                  <p
+                    className="font-sans text-xs font-600 tracking-widest uppercase mb-1"
+                    style={{ color: "var(--sage)" }}
+                  >
                     Address
                   </p>
-                  <p className="font-sans text-sm leading-relaxed" style={{ color: "var(--espresso)" }}>
-                    12 Bandra Reclamation Road,<br />
+                  <p
+                    className="font-sans text-sm leading-relaxed"
+                    style={{ color: "var(--espresso)" }}
+                  >
+                    12 Bandra Reclamation Road,
+                    <br />
                     Bandra West, Mumbai 400 050
                   </p>
                 </div>
               </div>
 
               <div className="flex gap-4">
-                <Clock size={18} style={{ color: "var(--latte)", flexShrink: 0, marginTop: 2 }} />
+                <Clock
+                  size={18}
+                  style={{ color: "var(--latte)", flexShrink: 0, marginTop: 2 }}
+                />
                 <div>
-                  <p className="font-sans text-xs font-600 tracking-widest uppercase mb-1" style={{ color: "var(--sage)" }}>
+                  <p
+                    className="font-sans text-xs font-600 tracking-widest uppercase mb-1"
+                    style={{ color: "var(--sage)" }}
+                  >
                     Hours
                   </p>
-                  <div className="font-sans text-sm" style={{ color: "var(--espresso)" }}>
+                  <div
+                    className="font-sans text-sm"
+                    style={{ color: "var(--espresso)" }}
+                  >
                     <div className="flex justify-between gap-8 mb-1">
                       <span>Monday – Friday</span>
-                      <span style={{ color: "var(--latte)" }}>7:00 am – 9:00 pm</span>
+                      <span style={{ color: "var(--latte)" }}>
+                        7:00 am – 9:00 pm
+                      </span>
                     </div>
                     <div className="flex justify-between gap-8 mb-1">
                       <span>Saturday</span>
-                      <span style={{ color: "var(--latte)" }}>8:00 am – 10:00 pm</span>
+                      <span style={{ color: "var(--latte)" }}>
+                        8:00 am – 10:00 pm
+                      </span>
                     </div>
                     <div className="flex justify-between gap-8">
                       <span>Sunday</span>
-                      <span style={{ color: "var(--latte)" }}>8:00 am – 8:00 pm</span>
+                      <span style={{ color: "var(--latte)" }}>
+                        8:00 am – 8:00 pm
+                      </span>
                     </div>
                   </div>
                 </div>
               </div>
 
               <div className="flex gap-4">
-                <Phone size={18} style={{ color: "var(--latte)", flexShrink: 0 }} />
+                <Phone
+                  size={18}
+                  style={{ color: "var(--latte)", flexShrink: 0 }}
+                />
                 <div>
-                  <p className="font-sans text-xs font-600 tracking-widest uppercase mb-1" style={{ color: "var(--sage)" }}>
+                  <p
+                    className="font-sans text-xs font-600 tracking-widest uppercase mb-1"
+                    style={{ color: "var(--sage)" }}
+                  >
                     Phone
                   </p>
                   <a
@@ -118,9 +159,15 @@ export default function VisitSection() {
               </div>
 
               <div className="flex gap-4">
-                <Mail size={18} style={{ color: "var(--latte)", flexShrink: 0 }} />
+                <Mail
+                  size={18}
+                  style={{ color: "var(--latte)", flexShrink: 0 }}
+                />
                 <div>
-                  <p className="font-sans text-xs font-600 tracking-widest uppercase mb-1" style={{ color: "var(--sage)" }}>
+                  <p
+                    className="font-sans text-xs font-600 tracking-widest uppercase mb-1"
+                    style={{ color: "var(--sage)" }}
+                  >
                     Email
                   </p>
                   <a
@@ -143,10 +190,7 @@ export default function VisitSection() {
               >
                 <Navigation size={14} /> Get Directions
               </a>
-              <a
-                href="#"
-                className="btn-outline flex-1 justify-center"
-              >
+              <a href="#" className="btn-outline flex-1 justify-center">
                 Reserve Table
               </a>
             </div>
